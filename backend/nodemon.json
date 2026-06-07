@@ -1,0 +1,14 @@
+{
+  "watch": ["src"],
+  "ignore": [
+    "src/**/*.log",
+    "src/**/logs/**",
+    "node_modules/**",
+    "frontend/**",
+    "logs/**",
+    "*.tmp"
+  ],
+  "delay": "250ms",
+  "ext": "js,json",
+  "verbose": false
+}
